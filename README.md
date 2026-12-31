@@ -34,7 +34,7 @@
     <tr>
       <td valign="middle"><a href="https://contextcake.com" aria-label="Open ContextCake"><img src="https://raw.githubusercontent.com/siracusa5/siracusa5/main/assets/context-cake.svg" width="24" alt=""></a> <strong>ContextCake</strong></td>
       <td valign="top">Local-first context resolution for AI agents and repositories.</td>
-      <td valign="top" nowrap>macOS app<br>Node.js<br>Web console</td>
+      <td valign="top" nowrap>macOS app<br>Linux app<br>Node.js<br>Web console</td>
       <td valign="top" nowrap><a href="https://contextcake.com" aria-label="ContextCake website">Website</a> · <a href="https://github.com/ContextCake/context-cake" aria-label="ContextCake source code">Source</a> · <a href="https://contextcake.com/docs" aria-label="ContextCake documentation">Docs</a> · <a href="https://contextcake.com/install" aria-label="Install ContextCake">Install</a></td>
     </tr>
     <tr>
