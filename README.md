@@ -69,9 +69,9 @@
     </tr>
     <tr>
       <td valign="middle"><a href="https://hometownmediatn.com" aria-label="Open Hometown Media"><img src="https://raw.githubusercontent.com/siracusa5/siracusa5/main/assets/hometown-media.png" width="24" alt=""></a> <strong>Hometown Media</strong></td>
-      <td valign="top">A website for a Tennessee sports and lifestyle media agency, and an iPhone app for families to share athlete highlights.</td>
-      <td valign="top" nowrap>Website<br>iPhone app</td>
-      <td valign="top"><a href="https://hometownmediatn.com" aria-label="Hometown Media website">Visit site</a> · <a href="https://apps.apple.com/us/app/hometown-media/id6828691094" aria-label="Hometown Media on the App Store">App Store</a></td>
+      <td valign="top">A website for a Tennessee sports and lifestyle media agency, and iPhone and Android apps for families to share athlete highlights.</td>
+      <td valign="top" nowrap>Website<br>iPhone app<br>Android app</td>
+      <td valign="top"><a href="https://hometownmediatn.com" aria-label="Hometown Media website">Visit site</a> · <a href="https://apps.apple.com/us/app/hometown-media/id6828691094" aria-label="Hometown Media on the App Store">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.hometownmedia.athletes" aria-label="Hometown Media on Google Play">Google Play</a></td>
     </tr>
     <tr>
       <td valign="middle"><a href="https://nashville-north.teamupathletics.com" aria-label="Open Team Up Athletics Nashville North"><img src="https://raw.githubusercontent.com/siracusa5/siracusa5/main/assets/teamup-nashville-north.svg" width="24" alt=""></a> <strong>Team Up Athletics — Nashville North</strong></td>
